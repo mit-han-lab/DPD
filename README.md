@@ -1,5 +1,9 @@
 <h1 align="center">DPD: Bidirectional Dual-Path KV Transfer for Efficient Prefill–Decode Disaggregated Agentic LLM Serving</h1>
 
+<p align="center">
+  <a href="assets/DPD.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B" alt="Paper (PDF)"></a>
+</p>
+
 https://github.com/user-attachments/assets/0085cfa7-e7cc-4b28-9817-07b281b7b632
 
 ## Overview
